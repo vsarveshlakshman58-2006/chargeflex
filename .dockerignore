@@ -1,0 +1,7 @@
+.venv
+.env
+keys
+*.db
+__pycache__
+mosquitto/data
+.git
