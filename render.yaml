@@ -1,0 +1,55 @@
+# Render Blueprint: New > Blueprint in the Render dashboard, pick this repo.
+# Secrets marked sync:false are asked for when you create it.
+services:
+  - type: web
+    name: chargeflex
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: CF_ADMIN_PHONE
+        sync: false
+      - key: CF_STATION_ID
+        value: KOR-01
+      - key: CF_STATION_NAME
+        value: ChargeFlex Koramangala
+      - key: CF_STATION_LAT
+        value: "12.9352"
+      - key: CF_STATION_LNG
+        value: "77.6245"
+      - key: CF_AVG_SPEED_KMH
+        value: "25"
+      - key: CF_DEV_MODE
+        sync: false
+      - key: CF_SMS_PROVIDER
+        sync: false
+      - key: CF_SMS_COUNTRY_CODE
+        value: "91"
+      - key: CF_FAST2SMS_API_KEY
+        sync: false
+      - key: CF_MSG91_AUTH_KEY
+        sync: false
+      - key: CF_MSG91_TEMPLATE_ID
+        sync: false
+      - key: CF_TWILIO_ACCOUNT_SID
+        sync: false
+      - key: CF_TWILIO_AUTH_TOKEN
+        sync: false
+      - key: CF_TWILIO_FROM_NUMBER
+        sync: false
+      - key: CF_DATABASE_URL
+        sync: false
+      - key: CF_PRIVATE_KEY_PEM
+        sync: false
+      - key: CF_MQTT_ENABLED
+        value: "1"
+      - key: CF_MQTT_HOST
+        sync: false
+      - key: CF_MQTT_PORT
+        value: "8883"
+      - key: CF_MQTT_TLS
+        value: "1"
+      - key: CF_MQTT_USER
+        sync: false
+      - key: CF_MQTT_PASS
+        sync: false
